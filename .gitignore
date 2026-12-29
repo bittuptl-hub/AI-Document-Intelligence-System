@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env
+
+# Private documents
+documents/*
+!documents/.gitkeep
+
+# Vector database
+chroma_db/
+
+# Downloaded models
+models/
